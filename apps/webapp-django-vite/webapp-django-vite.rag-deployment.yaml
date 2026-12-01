@@ -20,7 +20,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: rag
-          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-rag:1.4.10@sha256:861920b827ee7dc5f51fcccb9c56f698bf96a4bf52f509b8fd6b8c1be5cb55f4
+          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-rag:1.4.11@sha256:2e55a7cf8343008fd114dfb8c82cedd1b16d3d16aae2ce1ea460daca0ce04811
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false
