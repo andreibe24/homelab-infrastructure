@@ -20,7 +20,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: mcp
-          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-backend:1.4.12@sha256:1614bbfd54be2234f8f1576d75a27a96bbc833293ebb4bd41cfee6e479ac4289
+          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-backend:1.4.13@sha256:10d27d7362703fb16880717d7e1575842f5e929bea24c7859049a5d2edd41406
           imagePullPolicy: Always
           command:
             - python
