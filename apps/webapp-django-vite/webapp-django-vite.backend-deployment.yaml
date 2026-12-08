@@ -20,7 +20,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: backend
-          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-backend:1.4.13@sha256:10d27d7362703fb16880717d7e1575842f5e929bea24c7859049a5d2edd41406
+          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-backend:1.4.14@sha256:c041d2838732d976de1126da104031d1d27676d2ebc4ea88043f682d73030ea8
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false

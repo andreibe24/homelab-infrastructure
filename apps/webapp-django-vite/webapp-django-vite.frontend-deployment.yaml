@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-frontend:1.4.13@sha256:4033702ee41d377710e74bca51b8d8c4fa52a647702590aabfee3694614e6b91
+          image: ghcr.io/andreibe24/homelab-infrastructure/webapp-django-vite-frontend:1.4.14@sha256:aa67bf94ab33c62a707c5dfcab766db09064b8d351da7068bc58148fcd8d04e2
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
