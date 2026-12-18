@@ -9,7 +9,7 @@ TALOS_VERSION="v1.14.8"
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 KUBERNETES_VERSION="v1.38.0"
 # renovate: datasource=github-releases depName=kubernetes-sigs/gateway-api
-GATEWAY_API_VERSION="v1.7.0"
+GATEWAY_API_VERSION="v1.7.1"
 # renovate: datasource=docker depName=quay.io/cilium/charts/cilium
 CILIUM_VERSION="1.20.6"
 # renovate: datasource=docker depName=ghcr.io/controlplaneio-fluxcd/charts/flux-operator
