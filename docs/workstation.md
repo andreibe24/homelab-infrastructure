@@ -52,6 +52,12 @@ mkdir -p ~/.config/mise
 vim ~/.config/mise/config.toml
 ```
 
+## How to disable local registry
+```
+mise settings registry_floating=true
+mise cache clear
+```
+
 
 # Git Setup
 
