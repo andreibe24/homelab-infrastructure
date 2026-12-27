@@ -19,7 +19,8 @@ spec:
       ports:
         - port: 6379
           protocol: TCP
-    # The operator needs the separate admin port to configure the master.
+    # The operator needs the separate admin port to configure the master, and
+    # Dragonfly replicas connect to the master's admin port for replication.
     - from:
         - namespaceSelector:
             matchLabels:
@@ -27,10 +28,20 @@ spec:
           podSelector:
             matchLabels:
               control-plane: controller-manager
+        - podSelector:
+            matchLabels:
+              app: agentgateway-ratelimit-dragonfly
       ports:
         - port: 9999
           protocol: TCP
   egress:
+    - to:
+        - podSelector:
+            matchLabels:
+              app: agentgateway-ratelimit-dragonfly
+      ports:
+        - port: 9999
+          protocol: TCP
     - to:
         - namespaceSelector:
             matchLabels:

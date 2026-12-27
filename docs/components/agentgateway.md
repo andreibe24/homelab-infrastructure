@@ -297,9 +297,9 @@ service and an operator-managed Dragonfly instance using the Redis protocol.
 Dragonfly uses a 1Gi persistent volume from the cluster's default StorageClass,
 snapshots every minute, and no cache-mode eviction. This is not Redis AOF:
 an abrupt restart can lose updates since the last successful snapshot.
-A default provisioner or a matching pre-provisioned PV is required. NetworkPolicies
-restrict access to the proxy -> limiter -> Dragonfly chain, with Dragonfly's
-admin port accessible only to the operator in `redis-operator`. Both services stay
+A default provisioner or a matching pre-provisioned PV is required. NetworkPolicies restrict access to the proxy -> limiter -> Dragonfly chain, with
+Dragonfly's admin/replication port accessible only to the operator in
+`redis-operator` and peer Dragonfly pods. Both services stay
 internal and run without root privileges or Kubernetes API credentials.
 This is a single-instance homelab deployment, not a highly available quota store.
 Rate-limit service errors fail closed, blocking requests rather than bypassing
